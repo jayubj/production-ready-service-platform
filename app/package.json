@@ -1,0 +1,22 @@
+{
+  "name": "notes-api",
+  "version": "1.0.0",
+  "description": "Production-ready notes API — DevOps portfolio project",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0",
+    "vitest": "^2.1.0",
+    "eslint": "^9.0.0"
+  }
+}
