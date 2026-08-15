@@ -1,0 +1,25 @@
+# ===== Secrets / Environment =====
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Editor =====
+.vscode/
+.idea/
+
+# ===== Terraform =====
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# ===== App dependencies (จะเพิ่มตอนเขียนแอป) =====
+node_modules/
+__pycache__/
+*.pyc
